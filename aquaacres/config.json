@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "event_moon": {
+    "ramadan": {"2030": [1, 5]},
+    "eid_fitr": {"2030": [2, 3]},
+    "eid_adha": {"2030": [4, 13]},
+    "lunar_new_year": {"2030": [2, 3]}
+  },
+  "events_off": [],
+  "ads": {"inter_on": true, "inter_first_min": 15, "inter_gap_min": 4, "inter_max_session": 5},
+  "pearl": {"ad_gift": 5, "ad_max": 3, "pack_bonus_pct": 0, "pack_bonus_until": ""},
+  "notice": {"id": "welcome1", "title": "WELCOME!", "text": "Thanks for testing Aqua Acres. Your feedback helps us grow the farm!", "from": "", "until": ""},
+  "promo": {},
+  "min_build": 0
+}
