@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plixy Studio | Aqua Acres: Fish Farm Tycoon</title>
+<meta name="description" content="Discover Aqua Acres: Fish Farm Tycoon by Plixy Studio. Restore Grandpa’s fish farm, raise six aquatic species, hire workers and grow a cozy seafood business.">
+<meta name="theme-color" content="#0f1b2d">
+<style>
+:root{color-scheme:dark;--bg:#0f1b2d;--panel:#18283f;--text:#f2f4f8;--muted:#c8d0dc;--link:#9ad2ff;--line:#30435e}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.wrap{max-width:1050px;margin:auto;padding:32px 20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:72px;height:72px;border-radius:18px}
+h1{font-size:clamp(22px,4vw,30px);line-height:1.2;margin:0}
+.brand p{margin:4px 0 0;font-size:14px}
+p{color:var(--muted)}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid #ffd369;outline-offset:4px}
+.game{margin:30px 0;background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.feature{width:100%;height:auto;display:block}
+.content{padding:clamp(20px,4vw,36px)}
+.eyebrow{font-size:12px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;color:#a8dbc7;margin:0 0 8px}
+h2{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 14px}
+h3{font-size:23px;margin:0 0 12px}
+.intro{max-width:760px;font-size:17px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 6px}
+.button{display:inline-block;border-radius:10px;padding:11px 18px;font-weight:bold;text-decoration:none;font-size:15px;border:1px solid var(--line)}
+.primary{background:#ffd369;color:#152235;border-color:#ffd369}
+.secondary{background:#223751;color:var(--text)}
+.status{font-size:14px;color:#a8dbc7;margin:10px 0 0}
+.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:26px 0}
+.feature-item{border:1px solid var(--line);background:#142238;border-radius:12px;padding:16px}
+.feature-item strong{display:block}
+.feature-item p{font-size:14px;margin:5px 0 0}
+.trailer{margin-top:30px;border-top:1px solid var(--line);padding-top:25px}
+.video{position:relative;aspect-ratio:16/9;background:#0b1422;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.video iframe{width:100%;height:100%;border:0;display:block}
+.video-note{font-size:14px;margin:10px 0 0}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:12px 0 20px}
+footer nav{display:flex;gap:10px 22px;justify-content:center;flex-wrap:wrap}
+@media(max-width:600px){.wrap{padding:20px 14px}header{align-items:flex-start;flex-direction:column}.brand img{width:60px;height:60px}.features{grid-template-columns:1fr}.game{margin:20px 0}.actions .button{flex:1 1 auto;text-align:center}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">
+    <img src="logo.png" alt="Plixy Studio logo" width="72" height="72">
+    <div><h1>Plixy Studio</h1><p>We make cozy, relaxing mobile games.</p></div>
+  </div>
+  <a href="https://www.youtube.com/@PlixyStudio" target="_blank" rel="noopener noreferrer">YouTube channel &#8599;</a>
+</header>
+<main>
+  <article class="game" aria-labelledby="game-title">
+    <img class="feature" src="aqua-acres-feature.webp" alt="Aqua Acres artwork with farmers, colorful fish ponds and a sunny farm" width="1024" height="500" fetchpriority="high">
+    <div class="content">
+      <p class="eyebrow">Our game &middot; Android</p>
+      <h2 id="game-title">Aqua Acres: Fish Farm Tycoon</h2>
+      <p class="intro">Grandpa's fish farm needs you! Restore his old ponds, catch and process fresh seafood, hire your dream team and grow a thriving business in a colorful, cozy 3D world.</p>
+      <div class="actions">
+        <a class="button primary" href="#trailer">Watch official trailer</a>
+        <a class="button secondary" href="https://www.youtube.com/@PlixyStudio" target="_blank" rel="noopener noreferrer">Visit our YouTube channel &#8599;</a>
+        <!-- Add the Google Play download link here only after the public store listing is live. -->
+      </div>
+      <p class="status">Coming soon to Google Play.</p>
+      <div class="features">
+        <div class="feature-item"><strong>Discover six aquatic species</strong><p>Raise Tilapia, Trout, Salmon, Catfish, Barramundi and Shrimp.</p></div>
+        <div class="feature-item"><strong>Catch, chop, pack &amp; sell</strong><p>Harvest fish, process seafood and serve customers.</p></div>
+        <div class="feature-item"><strong>Build your farming team</strong><p>Hire workers, upgrade machines and expand your ponds.</p></div>
+        <div class="feature-item"><strong>Continue Grandpa's legacy</strong><p>Discover his letters as you restore the family farm.</p></div>
+      </div>
+      <section class="trailer" id="trailer" aria-labelledby="trailer-title">
+        <h3 id="trailer-title">Official gameplay trailer</h3>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/uoe3spYwJuk" title="Aqua Acres: Fish Farm Tycoon official gameplay trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <p class="video-note">Video hosted by YouTube. <a href="https://youtu.be/uoe3spYwJuk" target="_blank" rel="noopener noreferrer">Watch directly on YouTube</a> if the player does not load.</p>
+      </section>
+    </div>
+  </article>
+</main>
+<footer>
+  <nav aria-label="Legal and support links">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="bugbounty.html">Bug Bounty</a>
+  </nav>
+  <p>Contact: <a href="mailto:plixystudio.support@gmail.com">plixystudio.support@gmail.com</a></p>
+  <p>&copy; 2026 Plixy Studio</p>
+</footer>
+</div>
+</body>
+</html>
