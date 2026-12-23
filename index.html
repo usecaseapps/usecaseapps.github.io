@@ -26,7 +26,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #ffd369;outline-offset:4p
 h2{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 14px}
 h3{font-size:23px;margin:0 0 12px}
 .intro{max-width:760px;font-size:17px}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 6px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:22px 0 6px}
+.play-badge{display:inline-flex;align-items:center;max-width:100%;flex:0 0 auto}
+.play-badge img{display:block;width:194px;max-width:100%;height:auto}
 .button{display:inline-block;border-radius:10px;padding:11px 18px;font-weight:bold;text-decoration:none;font-size:15px;border:1px solid var(--line)}
 .primary{background:#ffd369;color:#152235;border-color:#ffd369}
 .secondary{background:#223751;color:var(--text)}
@@ -41,7 +43,7 @@ h3{font-size:23px;margin:0 0 12px}
 .video-note{font-size:14px;margin:10px 0 0}
 footer{text-align:center;color:var(--muted);font-size:14px;padding:12px 0 20px}
 footer nav{display:flex;gap:10px 22px;justify-content:center;flex-wrap:wrap}
-@media(max-width:600px){.wrap{padding:20px 14px}header{align-items:flex-start;flex-direction:column}.brand img{width:60px;height:60px}.features{grid-template-columns:1fr}.game{margin:20px 0}.actions .button{flex:1 1 auto;text-align:center}}
+@media(max-width:600px){.wrap{padding:20px 14px}header{align-items:flex-start;flex-direction:column}.brand img{width:60px;height:60px}.features{grid-template-columns:1fr}.game{margin:20px 0}.actions .button{flex:1 1 auto;text-align:center}.play-badge{flex:1 1 100%;justify-content:center}}
 </style>
 </head>
 <body>
@@ -61,11 +63,13 @@ footer nav{display:flex;gap:10px 22px;justify-content:center;flex-wrap:wrap}
       <h2 id="game-title">Aqua Acres: Fish Farm Tycoon</h2>
       <p class="intro">Grandpa's fish farm needs you! Restore his old ponds, catch and process fresh seafood, hire your dream team and grow a thriving business in a colorful, cozy 3D world.</p>
       <div class="actions">
-        <a class="button primary" href="#trailer">Watch official trailer</a>
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.plixystudio.aquaacres" target="_blank" rel="noopener noreferrer">
+          <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Aqua Acres on Google Play" width="646" height="250">
+        </a>
+        <a class="button secondary" href="#trailer">Watch official trailer</a>
         <a class="button secondary" href="https://www.youtube.com/@PlixyStudio" target="_blank" rel="noopener noreferrer">Visit our YouTube channel &#8599;</a>
-        <!-- Add the Google Play download link here only after the public store listing is live. -->
       </div>
-      <p class="status">Coming soon to Google Play.</p>
+      <p class="status">Available now on Google Play. Free to play with ads and optional in-app purchases.</p>
       <div class="features">
         <div class="feature-item"><strong>Discover six aquatic species</strong><p>Raise Tilapia, Trout, Salmon, Catfish, Barramundi and Shrimp.</p></div>
         <div class="feature-item"><strong>Catch, chop, pack &amp; sell</strong><p>Harvest fish, process seafood and serve customers.</p></div>
